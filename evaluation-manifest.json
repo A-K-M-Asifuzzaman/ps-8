@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "teamId": "LSH26-T020",
+  "problemId": "P08",
+  "problemName": "School Result Processing and GPA Engine",
+  "status": "ready",
+  "submissionFile": "SUBMISSION.md",
+  "entrypoints": {
+    "application": "apps/web",
+    "source": "src",
+    "web": "/",
+    "ledger": "/ledger",
+    "checkingLists": "/checking",
+    "ruleConfiguration": "/admin",
+    "health": "/api/health"
+  },
+  "requiredFeatures": [
+    "deterministic-gpa-engine",
+    "pre-publish-checking-lists",
+    "student-calculation-trace",
+    "batch-processing-cli-and-api",
+    "admin-rule-configuration"
+  ],
+  "notes": "Deterministic GPA Engine complying with R-10, R-11, R-12, R-13 rules. 41/41 tests passing."
+}
